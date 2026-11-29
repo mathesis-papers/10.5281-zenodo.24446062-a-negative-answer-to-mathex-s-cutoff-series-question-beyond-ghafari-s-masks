@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "mathex-2026-mo511715-cutoff-bound",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/mathex-2026-mo511715-cutoff-bound",
-  "site_url": "https://papers.trureturing.org/mathex-2026-mo511715-cutoff-bound/",
   "doi": "10.5281/zenodo.24446063",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/mathex-2026-mo511715-cutoff-bound",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/mathex-2026-mo511715-cutoff-bound/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "mathex-2026-mo511715-cutoff-bound"
 }
