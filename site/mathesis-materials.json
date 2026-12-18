@@ -1,6 +1,9 @@
 {
   "doi": "10.5281/zenodo.24446063",
-  "reading": {},
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.24446062-a-negative-answer-to-mathex-s-cutoff-series-question-beyond-ghafari-s-masks/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.24446062-a-negative-answer-to-mathex-s-cutoff-series-question-beyond-ghafari-s-masks/zh/"
+  },
   "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24446062-a-negative-answer-to-mathex-s-cutoff-series-question-beyond-ghafari-s-masks",
   "schema": "mathesis.materials.v1",
   "site_url": "https://papers.trureturing.org/10.5281-zenodo.24446062-a-negative-answer-to-mathex-s-cutoff-series-question-beyond-ghafari-s-masks/",
